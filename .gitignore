@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files (opsional, hapus baris ini kalau mau ikut diupload)
+# datamining_btc/output/models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
